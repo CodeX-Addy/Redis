@@ -3,3 +3,11 @@
 
 127.0.0.1:6379> HGET user:1001 name
 "Aditya"
+
+127.0.0.1:6379> HGETALL user:1001
+1) "name"
+2) "Aditya"
+3) "role"
+4) "Developer"
+5) "active"
+6) "1"
