@@ -11,3 +11,7 @@
 4) "Developer"
 5) "active"
 6) "1"
+
+127.0.0.1:6379> HMGET user:1001 name role
+1) "Aditya"
+2) "Developer"
