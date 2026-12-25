@@ -14,3 +14,13 @@ SCARD post:1:tags
 
 SREM post:1:tags "nosql"
 # (integer) 1
+
+SADD alice:roles "admin" "editor" "viewer"
+SADD bob:roles "editor" "viewer" "guest"
+
+SINTER alice:roles bob:roles
+# 1) "editor"
+# 2) "viewer"
+
+SDIFF alice:roles bob:roles
+# 1) "admin"
